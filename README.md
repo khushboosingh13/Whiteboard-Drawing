@@ -199,12 +199,6 @@ Collaboration (multi-user)
 
 React version (planned)
 
-
-👨‍💻 Author
-
-Gaurav
-MCA Student, Department of Computer Science, University of Delhi
-
 🏆 Why This Project Is Impressive
 
 Built fully from scratch without any drawing libraries
